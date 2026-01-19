@@ -72,6 +72,16 @@
   name: dcuvisa
 - columns:
   - checkno: 4
+    date: 2
+    debit: 9
+    description: 5
+    memo: 6
+  date_format: M/d/yyyy
+  ignore_lines_contains:
+  - Posted Date
+  name: truist
+- columns:
+  - checkno: 4
     date: 1
     debit: 2
     description: 5
